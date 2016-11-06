@@ -64,7 +64,7 @@ import org.springframework.web.servlet.config.annotation.WebMvcConfigurerAdapter
 public class MvcConfig extends WebMvcConfigurerAdapter {
     @Bean
     public ViewResolver getViewResolver() {
-        ViewResolver resolver = new TwigViewResolver("", ".html.twig");
+        ViewResolver resolver = new TwigViewResolver("", ".twig");
 
         return resolver;
     }
