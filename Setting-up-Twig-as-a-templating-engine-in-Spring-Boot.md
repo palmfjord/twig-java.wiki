@@ -53,7 +53,7 @@ public class TwigViewResolver extends AbstractTemplateViewResolver {
 ```java
 package <your namespace>.config;
 
-import com.smokingtracker.web.servlet.view.twig.TwigViewResolver;
+import <your namespace>.web.servlet.view.twig.TwigViewResolver;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.ViewResolver;
